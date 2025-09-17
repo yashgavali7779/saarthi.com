@@ -1,0 +1,187 @@
+.main_page{
+    background-color: rgb(171, 171, 171);
+
+}
+.nav-link {
+    margin:2% ;
+}
+.part1{
+    background-image: url("https://i.pinimg.com/1200x/c5/14/4f/c5144fd8612aae325f4a33b14584e279.jpg");
+    height:75dvh;
+    width: 100vw;
+   background-size: cover;
+     
+}
+.part1-hading{
+    color: rgba(243, 243, 243, 0.744);
+    border-width:10%;
+     text-align: center;
+    margin-bottom: 10%;
+    font-family: Trebuchet ;
+    font-size: 10vh;
+    border-inline-style:solid;
+    border-color: aqua;
+} 
+.hading-back{
+    background-color: rgba(0, 0, 0, 0.199);
+    height: 12vh;
+}
+/* Reset & base styles */
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: #f7f7f7;
+  padding: 40px 20px;
+}
+
+/* Container styling */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Card styling */
+.card {
+  position: relative;
+  width: 20vw;
+  background: linear-gradient(to bottom, #ffffff, #f2f2f2);
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+/* Icon styling */
+.icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 15px;
+  border: 2px solid #a3b8a3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+  width: 45px;
+  height: 45px;
+}
+
+/* Heading */
+.card h2 {
+  font-family: 'Georgia', serif;
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: #5b6e5b;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.card p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Decorative leaves */
+.decor {
+  position: absolute;
+  width: 50px;
+  bottom: 10px;
+}
+.part2{
+    margin-top: -10%;
+    margin-bottom: 20vh;
+}
+.part3{
+  background-image: url("https://i.pinimg.com/736x/cf/6d/18/cf6d18f8cd218a05d1c2c40cf958fa5b.jpg");
+  height: 40vh;
+  width: 100vw;
+  text-align: center;
+}
+.part3hading{
+  font-family: Georgia;
+  text-align: center;
+  color: rgb(90, 174, 177);
+  font-size: 8vh;
+  font-weight: bold;
+}
+.pary3subimages{
+  height: 50vh;
+  width: 40vh;
+  background-size: cover;
+  margin:10% 5% 1% 10%;
+  border-radius: 10px;
+}
+.subimagehading{
+  font-size: 4vh;
+  background-color: #9899db4b;
+  height: 15vh;
+  width: 45vh;
+  padding: 1%;
+ 
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  color:rgb(95, 146, 183) ;
+  margin:5%;
+}
+.subcard{
+  margin: 5%;
+}
+.part4{
+  margin-top:35%;
+ background-image: url("https://i.pinimg.com/736x/66/a3/13/66a313e9c9b5772e8b772d5f19f81fff.jpg");
+ margin-bottom: 10%;
+ height: 80vh;
+ width: 100vw;
+}
+.part4img{
+  margin-left:auto;
+  height:5vh ;
+  width:  70vh;
+  text-align: center;
+  margin: auto% auto% auto% auto;
+ 
+
+}
+.part4hading{
+  color:rgba(1, 15, 93, 0.953) ;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+  text-align: center;
+  padding: 5%;
+  
+}
+.part4para{
+  margin: %;
+  font-size: 2.5vh;
+  font-weight: 400;
+  background-color: #80ba8077;
+  padding: 2%;
+}
+ .part5test{
+   background-color: #484848;
+   height: 40VH;
+   background-size:cover;
+   
+ }
+ .part5para{
+   text-align: center;
+   color: #f7f7f7;
+   font-size: 5vh;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+  padding-top: 8vh;
+ }
+ .button_main_quiz{
+      height: 5vh;
+      width: 20vh;
+      text-align: center;
+      background-color:rgb(246, 244, 244) ;
+      color: #060500;
+      font-size: 2.5vh;
+      font-weight:500;
+      border-radius: 20px;
+      border-width: 1px;
+    }
